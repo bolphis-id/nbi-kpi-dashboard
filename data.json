@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-23T07:19:13+08:00",
-  "generated_at_label": "23 Nov 2026 07:19 WITA",
+  "generated_at": "2026-11-30T07:20:48+08:00",
+  "generated_at_label": "30 Nov 2026 07:20 WITA",
   "month": "2026-11",
   "month_label": "November 2026",
   "source": "Central Hub CRM NBI (Google Sheets) — agregat saja, tanpa nama/no HP",
   "brands": {
     "Bolphis": {
-      "total": 15083,
-      "closing": 11810,
-      "follow_up": 3273,
-      "hari_ini": 98,
+      "total": 15938,
+      "closing": 12480,
+      "follow_up": 3458,
+      "hari_ini": 148,
       "repeat_customers": 21,
       "repeat_total": 90,
-      "transaksi_bulan_ini": 3482,
+      "transaksi_bulan_ini": 4588,
       "closing_per_outlet": [
         {
           "outlet": "Tanpa outlet",
@@ -20,23 +20,23 @@
         },
         {
           "outlet": "Racing Centre",
-          "closing": 1020
+          "closing": 1237
         },
         {
           "outlet": "Alauddin",
-          "closing": 688
+          "closing": 823
         },
         {
           "outlet": "Sudiang",
-          "closing": 598
+          "closing": 763
         },
         {
           "outlet": "Maros",
-          "closing": 353
+          "closing": 430
         },
         {
           "outlet": "Panciro Gowa",
-          "closing": 286
+          "closing": 362
         }
       ],
       "leads": {
@@ -74,13 +74,13 @@
       "closing_pct": 78
     },
     "Risolna": {
-      "total": 8705,
-      "closing": 8140,
+      "total": 8849,
+      "closing": 8284,
       "follow_up": 565,
-      "hari_ini": 22,
+      "hari_ini": 24,
       "repeat_customers": 5,
       "repeat_total": 6,
-      "transaksi_bulan_ini": 685,
+      "transaksi_bulan_ini": 872,
       "closing_per_outlet": [
         {
           "outlet": "Tanpa outlet",
@@ -88,19 +88,19 @@
         },
         {
           "outlet": "Maros",
-          "closing": 225
+          "closing": 263
         },
         {
           "outlet": "Sudiang",
-          "closing": 163
+          "closing": 203
         },
         {
           "outlet": "Alauddin",
-          "closing": 129
+          "closing": 166
         },
         {
           "outlet": "Panciro Gowa",
-          "closing": 127
+          "closing": 156
         }
       ],
       "leads": {
@@ -138,13 +138,13 @@
       "closing_pct": 94
     },
     "Nano's Bakery": {
-      "total": 359,
-      "closing": 356,
+      "total": 403,
+      "closing": 400,
       "follow_up": 3,
-      "hari_ini": 12,
+      "hari_ini": 6,
       "repeat_customers": 1,
       "repeat_total": 1,
-      "transaksi_bulan_ini": 277,
+      "transaksi_bulan_ini": 346,
       "closing_per_outlet": [
         {
           "outlet": "Tanpa outlet",
@@ -152,15 +152,15 @@
         },
         {
           "outlet": "Panciro Gowa",
-          "closing": 101
+          "closing": 125
         },
         {
           "outlet": "Alauddin",
-          "closing": 90
+          "closing": 107
         },
         {
           "outlet": "Maros",
-          "closing": 8
+          "closing": 11
         },
         {
           "outlet": "Sudiang",
@@ -203,57 +203,57 @@
     }
   },
   "spend": {
-    "period": "1–22 November 2026 WITA • Agregat periode penuh • Admin CS parsial 1–6 Nov • Kunjungan profil belum tersedia.",
-    "source": "Supermetrics FA • Manager Ian act_1280896160912027 • 23 November 2026 06.01 WITA • IDR • timezone sumber Asia/Makassar • atribusi default sumber.",
+    "period": "1–29 November2026 WITA • Agregat periode penuh • AdminCS parsial1–20Nov;21–29Nov dan omzet menunggu. Kunjungan profil/halaman belum tersedia; tidak diganti klik.",
+    "source": "Supermetrics FA • Manager Ian act_1280896160912027 • ditarik30November2026 sekitar06.03WITA • IDR • sumberAsia/Makassar • conversion_window kosong=atribusi default akun • include_deleted_items=true. Akumulasi1–29November. Total spend/chat harian cocok dengan campaign periode penuh.",
     "brands": {
       "Bolphis": {
-        "spend_total": 36960854,
-        "spend_total_incl_tax": 41026548,
-        "spend_ctwa": 13800599,
-        "spend_awareness": 23160255,
+        "spend_total": 48609379,
+        "spend_total_incl_tax": 53956411,
+        "spend_ctwa": 18456341,
+        "spend_awareness": 30153038,
         "spend_big_order": 0,
-        "ctwa_chats": 2292,
-        "cost_per_chat": 6021,
+        "ctwa_chats": 3031,
+        "cost_per_chat": 6089,
         "campaigns": [
           {
             "campaign": "All Outlet CTWA",
-            "spend": 13800599,
-            "chats": 2292,
+            "spend": 18456341,
+            "chats": 3031,
             "group": "Pemasaran"
           },
           {
             "campaign": "Bolphis Awareness Mks,Mrs,Gw",
-            "spend": 7869645,
-            "chats": 10,
+            "spend": 10171073,
+            "chats": 13,
             "group": "Pemasaran"
           },
           {
             "campaign": "Bolphis Bandara - Awareness",
-            "spend": 4383227,
-            "chats": 1,
+            "spend": 5792524,
+            "chats": 2,
             "group": "Pemasaran"
           },
           {
             "campaign": "Outlet Sudiang - Awareness",
-            "spend": 3256651,
-            "chats": 10,
+            "spend": 4301482,
+            "chats": 12,
             "group": "Pemasaran"
           },
           {
             "campaign": "Outlet Racing - Awareness",
-            "spend": 3267126,
-            "chats": 7,
+            "spend": 4383413,
+            "chats": 9,
             "group": "Pemasaran"
           },
           {
             "campaign": "Outlet Maros - Awareness",
-            "spend": 2833145,
-            "chats": 5,
+            "spend": 3469630,
+            "chats": 6,
             "group": "Pemasaran"
           },
           {
             "campaign": "Outlet Panciro - Awareness",
-            "spend": 1550461,
+            "spend": 2034916,
             "chats": 0,
             "group": "Pemasaran"
           }
