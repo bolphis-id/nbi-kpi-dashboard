@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-30T07:20:48+08:00",
-  "generated_at_label": "30 Nov 2026 07:20 WITA",
-  "month": "2026-11",
-  "month_label": "November 2026",
+  "generated_at": "2026-12-01T07:20:45+08:00",
+  "generated_at_label": "01 Dec 2026 07:20 WITA",
+  "month": "2026-12",
+  "month_label": "December 2026",
   "source": "Central Hub CRM NBI (Google Sheets) — agregat saja, tanpa nama/no HP",
   "brands": {
     "Bolphis": {
-      "total": 15938,
-      "closing": 12480,
-      "follow_up": 3458,
-      "hari_ini": 148,
+      "total": 16020,
+      "closing": 12563,
+      "follow_up": 3457,
+      "hari_ini": 82,
       "repeat_customers": 21,
       "repeat_total": 90,
-      "transaksi_bulan_ini": 4588,
+      "transaksi_bulan_ini": 0,
       "closing_per_outlet": [
         {
           "outlet": "Tanpa outlet",
@@ -20,23 +20,23 @@
         },
         {
           "outlet": "Racing Centre",
-          "closing": 1237
+          "closing": 1258
         },
         {
           "outlet": "Alauddin",
-          "closing": 823
+          "closing": 842
         },
         {
           "outlet": "Sudiang",
-          "closing": 763
+          "closing": 783
         },
         {
           "outlet": "Maros",
-          "closing": 430
+          "closing": 446
         },
         {
           "outlet": "Panciro Gowa",
-          "closing": 362
+          "closing": 369
         }
       ],
       "leads": {
@@ -74,13 +74,13 @@
       "closing_pct": 78
     },
     "Risolna": {
-      "total": 8849,
-      "closing": 8284,
+      "total": 8867,
+      "closing": 8302,
       "follow_up": 565,
-      "hari_ini": 24,
+      "hari_ini": 18,
       "repeat_customers": 5,
       "repeat_total": 6,
-      "transaksi_bulan_ini": 872,
+      "transaksi_bulan_ini": 0,
       "closing_per_outlet": [
         {
           "outlet": "Tanpa outlet",
@@ -88,19 +88,19 @@
         },
         {
           "outlet": "Maros",
-          "closing": 263
+          "closing": 270
         },
         {
           "outlet": "Sudiang",
-          "closing": 203
+          "closing": 206
         },
         {
           "outlet": "Alauddin",
-          "closing": 166
+          "closing": 168
         },
         {
           "outlet": "Panciro Gowa",
-          "closing": 156
+          "closing": 162
         }
       ],
       "leads": {
@@ -138,13 +138,13 @@
       "closing_pct": 94
     },
     "Nano's Bakery": {
-      "total": 403,
-      "closing": 400,
+      "total": 407,
+      "closing": 404,
       "follow_up": 3,
-      "hari_ini": 6,
+      "hari_ini": 4,
       "repeat_customers": 1,
       "repeat_total": 1,
-      "transaksi_bulan_ini": 346,
+      "transaksi_bulan_ini": 0,
       "closing_per_outlet": [
         {
           "outlet": "Tanpa outlet",
@@ -152,11 +152,11 @@
         },
         {
           "outlet": "Panciro Gowa",
-          "closing": 125
+          "closing": 128
         },
         {
           "outlet": "Alauddin",
-          "closing": 107
+          "closing": 108
         },
         {
           "outlet": "Maros",
